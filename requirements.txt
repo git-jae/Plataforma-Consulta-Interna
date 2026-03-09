@@ -1,0 +1,8 @@
+pandas
+mysql-connector-python
+python-dotenv
+openpyxl
+streamlit
+psycopg2-binary
+
+
